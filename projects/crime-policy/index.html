@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Did three-strikes laws change state crime trends? | Olamide Afolabi</title>
+  <meta name="description" content="DASC 690 capstone: Tableau dashboards on U.S. state crime trends and a before-and-after analysis of three-strikes laws.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../../">Olamide Afolabi</a>
+    <nav class="nav">
+      <a href="../../#projects">Projects</a>
+      <a href="../../#about">About</a>
+      <a href="../../resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="crumb"><a href="../../#projects">← All projects</a></p>
+  <div class="project-head">
+    <span class="meta">DASC 690 Capstone · Old Dominion University · Fall 2026</span><span class="status">In progress</span>
+    <h1>Did three-strikes laws change state crime trends?</h1>
+    <p class="lede">My capstone studies decades of U.S. state crime trends and asks whether crime rates moved after states adopted three-strikes sentencing laws. The results go into interactive Tableau dashboards.</p>
+    <dl class="facts"><div><dt>Role</dt><dd>Solo project</dd></div><div><dt>Tools</dt><dd>Python, pandas, NumPy, Excel, Tableau</dd></div><div><dt>Data</dt><dd>FBI UCR / Crime Data Explorer, U.S. Census</dd></div><div><dt>Status</dt><dd>Final results Dec 2026</dd></div></dl>
+  </div>
+  <article class="prose">
+
+    <h2>The question</h2>
+    <p>Sentencing policy changed a lot in the 1990s. Did the states that adopted three-strikes laws see different crime trends afterward than the states that didn't?</p>
+
+    <h2>Data</h2>
+    <ul>
+      <li><strong>CORGIS <code>state_crime</code></strong>: FBI Uniform Crime Reporting data by state, 1960–2019.</li>
+      <li><strong>FBI Crime Data Explorer</strong>: extends the state series through 2024, so the analysis covers recent years.</li>
+      <li><strong>U.S. Census population estimates</strong>: used to compute rates per 100,000 residents.</li>
+      <li><strong>Vera Institute policy data</strong>: the year each state enacted its three-strikes law.</li>
+    </ul>
+
+    <h2>Approach</h2>
+    <ol>
+      <li><strong>Join and clean.</strong> Combine the historical and recent FBI series in Python and standardize state names and years. Then compute per-capita rates.</li>
+      <li><strong>Describe the long-run trend.</strong> Show the early-1990s national peak and rank states over the full period and over recent years.</li>
+      <li><strong>Event-aligned comparison.</strong> Line up adopting states by their enactment year and compare the years before and after adoption. States that never adopted the law serve as a comparison group, and the analysis allows for a lag before any effect shows up.</li>
+      <li><strong>Check robustness.</strong> Compare murder and nonnegligent manslaughter, which have a consistent definition, against total violent crime. Account for the FBI's 2013 rape-definition change and the NIBRS reporting transition.</li>
+    </ol>
+
+    <div class="callout">Three-strikes laws are the main analysis because each state has a clear enactment date. A federal policy like the 1968 Safe Streets Act doesn't have a state-by-state comparison group.</div>
+
+    <h2>Status</h2>
+    <p>The data pipeline and descriptive dashboards are done and were presented at mid-semester. The policy analysis is underway. This page will be updated with the dashboards, code and findings when the final submission is complete.</p>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Olamide Afolabi</span>
+    <span><a href="mailto:holartobad@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/olamide-afolabi-/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Fola-b3" target="_blank" rel="noopener">GitHub</a></span>
+  </div>
+</footer>
+</body>
+</html>

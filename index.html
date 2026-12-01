@@ -1,306 +1,149 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Olamide Afolabi | Data Science & Analytics Portfolio</title>
-    <style>
-        :root {
-            --bg-color: #f8f9fa;
-            --text-color: #212529;
-            --primary-color: #003366; /* Deep corporate blue */
-            --accent-color: #4a5568;
-            --card-bg: #ffffff;
-            --border-color: #e2e8f0;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: var(--text-color);
-            background-color: var(--bg-color);
-            margin: 0;
-            padding: 0;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-
-        header {
-            margin-bottom: 40px;
-            border-bottom: 2px solid var(--border-color);
-            padding-bottom: 20px;
-        }
-
-        header h1 {
-            color: var(--primary-color);
-            margin: 0 0 10px 0;
-            font-size: 2.5rem;
-        }
-
-        header p {
-            font-size: 1.1rem;
-            color: var(--accent-color);
-            margin: 0;
-        }
-
-        .links {
-            margin-top: 15px;
-        }
-
-        .links a {
-            color: var(--primary-color);
-            text-decoration: none;
-            margin-right: 20px;
-            font-weight: bold;
-        }
-
-        .links a:hover {
-            text-decoration: underline;
-        }
-
-        section {
-            margin-bottom: 50px;
-        }
-
-        h2 {
-            color: var(--primary-color);
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 8px;
-            font-size: 1.75rem;
-        }
-
-        .featured-project {
-            background-color: var(--card-bg);
-            border: 2px solid var(--primary-color);
-            border-radius: 8px;
-            padding: 30px;
-            margin-bottom: 30px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-        }
-
-        .project-card {
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            padding: 25px;
-            margin-bottom: 25px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
-        }
-
-        .project-title {
-            font-size: 1.4rem;
-            margin-top: 0;
-            margin-bottom: 10px;
-        }
-
-        .project-title a {
-            color: var(--primary-color);
-            text-decoration: none;
-        }
-
-        .project-title a:hover {
-            text-decoration: underline;
-        }
-
-        .tag {
-            display: inline-block;
-            background-color: #edf2f7;
-            color: #4a5568;
-            padding: 4px 10px;
-            border-radius: 4px;
-            font-size: 0.85rem;
-            font-weight: 500;
-            margin-right: 8px;
-            margin-bottom: 10px;
-        }
-
-        .project-img {
-            width: 100%;
-            max-width: 100%;
-            height: auto;
-            border-radius: 6px;
-            margin: 15px 0;
-            border: 1px solid var(--border-color);
-        }
-
-        ul {
-            padding-left: 20px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        .download-btn {
-            display: inline-block;
-            background-color: var(--primary-color);
-            color: white;
-            padding: 10px 18px;
-            border-radius: 5px;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 0.95rem;
-            margin-top: 10px;
-            margin-right: 15px;
-        }
-
-        .download-btn:hover {
-            opacity: 0.9;
-        }
-
-        .secondary-btn {
-            display: inline-block;
-            background-color: #fff;
-            color: var(--primary-color);
-            border: 1px solid var(--primary-color);
-            padding: 10px 18px;
-            border-radius: 5px;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 0.95rem;
-            margin-top: 10px;
-            margin-right: 15px;
-        }
-
-        .secondary-btn:hover {
-            background-color: #edf2f7;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olamide Afolabi | Data Analytics Portfolio</title>
+  <meta name="description" content="Data analytics portfolio of Olamide (Fola) Afolabi: Python, SQL, R and Tableau projects on crime policy, retail profitability, severe weather and consumer health data.">
+  <meta property="og:title" content="Olamide Afolabi | Data Analytics Portfolio">
+  <meta property="og:description" content="Python, SQL, R and Tableau projects: crime policy, retail profitability, severe weather, consumer health data.">
+  <meta property="og:image" content="assets/img/safest-states-bar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-    <div class="container">
-        <!-- HEADER -->
-        <header>
-            <h1>Olamide Afolabi</h1>
-            <p>Data Science Student | Business Analytics & Predictive Modeling Specialist</p>
-            <div class="links">
-                <a href="https://github.com/Fola-b3" target="_blank">GitHub Profile</a>
-                <a href="#" target="_blank">LinkedIn Profile</a>
-            </div>
-        </header>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./">Olamide Afolabi</a>
+    <nav class="nav">
+      <a href="#projects">Projects</a>
+      <a href="#skills" class="hide-sm">Skills</a>
+      <a href="#about">About</a>
+      <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
+  </div>
+</header>
 
-        <!-- PROJECT 1: EXPLORING THE TOP 5 SAFEST STATES IN THE USA -->
-        <section>
-            <h2>🏆 Featured Data Science Case Study</h2>
-            <div class="featured-project">
-                <h3 class="project-title">U.S. Violent Crime Analysis & Regional Metrics Evaluation</h3>
-                <span class="tag">Python (Pandas)</span>
-                <span class="tag">Matplotlib</span>
-                <span class="tag">Data Engineering / ETL</span>
-                <span class="tag">Statistical Modeling</span>
-                
-                <p><strong>CS 625 Graduate Final Project:</strong> Developed a programmatic data pipeline to clean, filter, and evaluate historical Federal Bureau of Investigation (FBI) and U.S. Department of Justice datasets spanning 1960 through 2019. The analysis isolates continuous metric distributions across violent crime definitions to identify geographic safety patterns.</p>
-                
-                <h4>🛠️ Data Pipeline & ETL Architecture</h4>
-                <p>To eliminate statistical bias and ensure modern analytical comparative constraints, a dedicated Python ETL pipeline was constructed to execute the following optimizations:</p>
-                <ul>
-                    <li><strong>Feature Extraction:</strong> Isolated critical target arrays: <code>State, Year, Population, Data.Rates.Violent.All, Data.Totals.Violent.All</code>.</li>
-                    <li><strong>Temporal Filtering:</strong> Extracted a clean multi-decade matrix restricting evaluation fields to the years 2000 through 2019.</li>
-                    <li><strong>Anomaly Mitigation:</strong> Systematically removed aggregate national summaries (e.g., 'United States' totals rows) to ensure independent state computations, handled numeric formatting transformations, and dropped incomplete array strings.</li>
-                </ul>
+<main class="wrap">
 
-                <h4>📈 Empirical Insights & Baseline Comparisons</h4>
-                <p>By computing an analytical baseline representing the national violent crime metric (calculating total nationwide violent events against absolute U.S. population matrices), a baseline reference score of <strong>379.4 incidents per 100,000 residents</strong> was established. Filtering for the latest reporting period isolated a tight cluster of safe zones centered in the Northeastern region:</p>
-                
-                <ul>
-                    <li><strong>1. Maine:</strong> 115.2 per 100k residents (Lowest baseline distribution nationwide)</li>
-                    <li><strong>2. New Hampshire:</strong> 152.5 per 100k residents</li>
-                    <li><strong>3. Connecticut:</strong> 183.6 per 100k residents</li>
-                    <li><strong>4. Vermont:</strong> 202.2 per 100k residents</li>
-                    <li><strong>5. New Jersey:</strong> 206.9 per 100k residents</li>
-                </ul>
-
-                <h4>📊 Horizontal Visual Ranking Model</h4>
-                <p>A horizontal axis configuration was chosen to eliminate textual overlap on category labels. This visualization overlays a calculated national average parameter line to establish immediate comparative contrast.</p>
-                
-                <img src="barchart.png" alt="Top 5 Safest US States Horizontal Bar Chart" class="project-img" style="max-width: 600px; display: block; margin: 0 auto;">
-
-                <div class="links" style="margin-top: 20px;">
-                    <a href="https://github.com/Fola-b3/olamide-afolabi.github.io/blob/main/cleaned_dataset.py" target="_blank">🔗 View Pipeline Script (cleaned_dataset.py)</a>
-                    <a href="https://github.com/Fola-b3/olamide-afolabi.github.io/blob/main/top5states.py" target="_blank">🔗 View Plotting Script (top5states.py)</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- PROJECT 2: SUPERSTORE BUSINESS INTELLIGENCE -->
-        <section>
-            <h2>📊 Business Intelligence & Analytics Audits</h2>
-            <div class="project-card">
-                <h3 class="project-title">Superstore Operational Performance Analysis</h3>
-                <span class="tag">Tableau Desktop</span>
-                <span class="tag">Operational Auditing</span>
-                <span class="tag">Margin Optimization</span>
-                
-                <p><strong>BNAL 403 Business Analytics Term Project:</strong> Conducted a corporate diagnostic operational audit evaluating product margin distributions across regional retail networks to flag profit degradation vectors.</p>
-                
-                <div style="margin-top: 15px;">
-                    <a href="Superstore report.docx" class="download-btn" download>📥 Download Report (.docx)</a>
-                    <a href="Superstore_Analysis.twbx" class="download-btn" download>📊 Download Workbook (.twbx)</a>
-                    
-                </div>
-            </div>
-        </section>
-
-        <!-- PROJECT 3: HARDWARE/SPATIAL ENGINEERING -->
-        <section>
-            <h2>💻 Technical Engineering & Structural Modifications</h2>
-            <div class="project-card">
-                <h3 class="project-title">Structural Configuration & Assembly Optimization — LEGO Porsche 911</h3>
-                <span class="tag">Spatial Engineering</span>
-                <span class="tag">Structural Optimization</span>
-                <p>Managed a complex mechanical reconstruction workflow transforming the baseline design architecture from its Targa specification into a highly complex Turbo Coupe engineering layout.</p>
-                <ul>
-                    <li>Reconciled complex modular configuration shifts while tracking spatial part dependencies to eliminate component structural fatigue.</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- PROJECT 4: MARKETING ANALYTICS -->
-        <section>
-            <h2>📈 Exploratory Consumer Behavior Studies</h2>
-            <div class="project-card">
-                <h3 class="project-title">Bellabeat Consumer Smart Device Analytics</h3>
-                <span class="tag">Tableau Public</span>
-                <span class="tag">User Metrics</span>
-                <p>Exploratory tracking data research project capturing consumer health-biometrics behavior variables to optimize mobile marketing notifications engagement timing.</p>
-                
-                <img src="bellabeatapp.png" alt="Bellabeat App Case Study Dashboard" class="project-img">
-                
-                <div style="margin-top: 15px;">
-              <a href="https://public.tableau.com/app/profile/olamide.a.afolabo/viz/BellaappCapstone/Dashboard1" target="_blank" class="secondary-btn">🌐 Review Interactive Dashboard on Tableau Public</a>            
-                </div>
-            </div>
-        </section>
-
-        <!-- NEW SECTION: ADDITIONAL VISUAL ASSETS & EXTRAS -->
-        <section>
-            <h2>🖼️ Additional Analytics & Visualization Deliverables</h2>
-            <div class="project-card">
-                <p>Supplemental interactive metrics dashboards and performance heatmaps tracking organizational dataset profiles:</p>
-                
-                <h4>Dashboard Operations Core Profile</h4>
-                <img src="primary.png" alt="Primary Operations Core Dashboard" class="project-img">
-                
-                <h4>Severe Event Metrics Performance Matrix</h4>
-                <img src="heatmap.png" alt="Severe Event Metrics Heatmap" class="project-img">
-            </div>
-        </section>
-
-        <!-- TECHNICAL TOOLKIT -->
-        <section>
-            <h2>🛠️ Technical Toolkit</h2>
-            <ul>
-                <li><strong>Languages:</strong> Python (Pandas, NumPy, Scikit-Learn, Matplotlib), R Studio, SQL</li>
-                <li><strong>Data Visualization & Tools:</strong> Tableau Desktop, Tableau Public, Git, Jupyter Notebooks</li>
-                <li><strong>Methodologies:</strong> Data Engineering & ETL, Business Intelligence Auditing, Statistical Analysis, Matrix Filtering</li>
-            </ul>
-        </section>
+  <div class="hero">
+    <p class="eyebrow">Data Analyst · Richmond, VA</p>
+    <h1>I turn messy public data into clear, defensible answers.</h1>
+    <p class="lede">Operations Analyst at Bank of America and M.S. student in Data Science &amp; Business Analytics at Old Dominion University. I work in Python, SQL, R and Tableau, from cleaning raw data to the dashboard and the recommendation.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">See projects</a>
+      <a class="btn ghost" href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/olamide-afolabi-/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/Fola-b3" target="_blank" rel="noopener">GitHub</a>
     </div>
+  </div>
 
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="section-sub">Graduate and independent work, newest first.</p>
+
+    <div class="projects">
+
+      <a class="card wide" href="projects/crime-policy/">
+        <div class="thumb placeholder" aria-hidden="true">Dashboards coming with final results</div>
+        <div class="body">
+          <span class="meta">DASC 690 Capstone · Fall 2026</span><span class="status">In progress</span>
+          <h3>Did three-strikes laws change state crime trends?</h3>
+          <p>Interactive Tableau dashboards on U.S. state crime from the 1960s through 2024. A before-and-after comparison lines up states by the year they adopted a three-strikes law.</p>
+          <ul class="tags"><li>Python</li><li>pandas</li><li>Tableau</li><li>Policy analysis</li></ul>
+          <span class="more">Read the project →</span>
+        </div>
+      </a>
+
+      <a class="card wide" href="projects/safest-states/">
+        <div class="thumb" style="background-image:url('assets/img/safest-states-bar.png'); background-size:contain; background-color:#fff;" role="img" aria-label="Bar chart of the five states with the lowest violent crime rates"></div>
+        <div class="body">
+          <span class="meta">CS 625 Data Visualization · Fall 2025</span>
+          <h3>The five safest U.S. states for violent crime</h3>
+          <p>A Python cleaning pipeline and chart built on 60 years of FBI crime data. In 2019, Maine's violent crime rate was 115 per 100,000 residents, less than a third of the U.S. rate of 379.</p>
+          <ul class="tags"><li>Python</li><li>pandas</li><li>Matplotlib</li></ul>
+          <span class="more">Read the project →</span>
+        </div>
+      </a>
+
+      <a class="card wide" href="projects/superstore/">
+        <div class="thumb placeholder" aria-hidden="true">Tableau workbook + report</div>
+        <div class="body">
+          <span class="meta">BNAL 403 Business Analytics</span>
+          <h3>Finding Superstore's profit leak</h3>
+          <p>A Tableau audit of sales, profit and returns across U.S. states. It found that Tables lose money on heavy discounts and that return rates vary by region, and it recommends two fixes that need no new investment.</p>
+          <ul class="tags"><li>Tableau</li><li>Excel</li><li>Business recommendations</li></ul>
+          <span class="more">Read the project →</span>
+        </div>
+      </a>
+
+      <a class="card wide" href="projects/hampton-roads-storms/">
+        <div class="thumb" style="background-image:url('assets/img/storm-dashboard.png');" role="img" aria-label="Storm events dashboard"></div>
+        <div class="body">
+          <span class="meta">Tableau dashboards</span>
+          <h3>Tornadoes and tropical storms in Hampton Roads, 2009–2024</h3>
+          <p>Two dashboards map storm events by city and year across Norfolk, Virginia Beach, Chesapeake, Suffolk and their neighbors, and pick out the localities hit most often.</p>
+          <ul class="tags"><li>Tableau</li><li>Heat maps</li><li>Geographic trends</li></ul>
+          <span class="more">Read the project →</span>
+        </div>
+      </a>
+
+      <a class="card wide" href="projects/bellabeat/">
+        <div class="thumb" style="background-image:url('assets/img/bellabeat-dashboard.png');" role="img" aria-label="Bellabeat dashboard"></div>
+        <div class="body">
+          <span class="meta">Google Data Analytics Capstone</span>
+          <h3>How smart-device users move, sleep and miss their goals</h3>
+          <p>A Tableau Public case study of Fitbit tracker data for the wellness brand Bellabeat. Users missed their daily activity goal on 58% of days, and Sundays were the least active day.</p>
+          <ul class="tags"><li>Tableau Public</li><li>Consumer analytics</li></ul>
+          <span class="more">Read the project →</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="section-sub">What I use day to day and in coursework.</p>
+    <div class="cols">
+      <div>
+        <h3>Languages</h3>
+        <ul><li>Python (pandas, NumPy, Matplotlib, scikit-learn)</li><li>SQL</li><li>R</li></ul>
+      </div>
+      <div>
+        <h3>Tools</h3>
+        <ul><li>Tableau Desktop &amp; Public</li><li>Excel</li><li>Git &amp; GitHub</li><li>Jupyter</li></ul>
+      </div>
+      <div>
+        <h3>Methods</h3>
+        <ul><li>Data cleaning &amp; ETL</li><li>Statistical analysis &amp; regression</li><li>Predictive modeling</li><li>Dashboard design</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p class="section-sub">Psychology training, IT foundations, analytics in finance.</p>
+    <ul class="timeline">
+      <li><div><strong>Operations Analyst</strong>, Bank of America</div><span>Henrico, VA · 2022–present</span></li>
+      <li><div><strong>M.S. Data Science &amp; Business Analytics</strong>, Old Dominion University</div><span>Expected May 2027</span></li>
+      <li><div><strong>B.S. Psychology</strong>, Virginia Commonwealth University</div><span>Richmond, VA</span></li>
+      <li><div><strong>A.S. Information Technology</strong>, Brightpoint Community College</div><span>Chesterfield, VA</span></li>
+      <li><div><strong>Google Data Analytics Professional Certificate</strong></div><span>Certification</span></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Olamide Afolabi</span>
+    <span><a href="mailto:holartobad@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/olamide-afolabi-/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Fola-b3" target="_blank" rel="noopener">GitHub</a> · <a href="https://public.tableau.com/app/profile/olamide.a.afolabo" target="_blank" rel="noopener">Tableau Public</a></span>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

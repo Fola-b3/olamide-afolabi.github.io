@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tornadoes and tropical storms in Hampton Roads, 2009–2024 | Olamide Afolabi</title>
+  <meta name="description" content="Tableau dashboards mapping severe storm events by city and year across Hampton Roads, Virginia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../../">Olamide Afolabi</a>
+    <nav class="nav">
+      <a href="../../#projects">Projects</a>
+      <a href="../../#about">About</a>
+      <a href="../../resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="crumb"><a href="../../#projects">← All projects</a></p>
+  <div class="project-head">
+    <span class="meta">Tableau dashboards</span>
+    <h1>Tornadoes and tropical storms in Hampton Roads, 2009–2024</h1>
+    <p class="lede">Which parts of Hampton Roads get hit by severe storms most often, and has that changed over time? Two Tableau dashboards break down tornado and tropical-storm events by city, county and year.</p>
+    <dl class="facts"><div><dt>Tools</dt><dd>Tableau Desktop</dd></div><div><dt>Data</dt><dd>NOAA storm event records</dd></div><div><dt>Area</dt><dd>Norfolk, Virginia Beach, Chesapeake, Suffolk, Hampton, Newport News, Northampton</dd></div><div><dt>Years</dt><dd>2009–2024</dd></div></dl>
+  </div>
+  <article class="prose">
+
+    <figure>
+      <img src="../../assets/img/storm-dashboard.png" alt="Dashboard with a heat map of storm events by location and year, a line chart of events over time, and a bar chart of total events by location">
+      <figcaption>Overview dashboard: events by location and year (heat map), trend lines, and total events by location, colored by event type.</figcaption>
+    </figure>
+
+    <h2>What it shows</h2>
+    <ul>
+      <li>The Norfolk and Virginia Beach coastal zones had the most events, eight each, and almost all of them were tropical storms.</li>
+      <li>Most tornado events were in Suffolk and Chesapeake. Suffolk had its busiest year in 2020, with four tornadoes.</li>
+      <li>Activity comes in bursts rather than as a steady trend. Most locations show a single spike year followed by quiet years.</li>
+    </ul>
+
+    <figure>
+      <img src="../../assets/img/tornado-dashboard.png" alt="Tornado heat map by county and year next to a tornado trend line chart">
+      <figcaption>Tornado-only view: a heat map by county and year, and a trend line for each locality.</figcaption>
+    </figure>
+
+    <h2>Design choices</h2>
+    <ul>
+      <li>The heat map shows <em>where and when</em> at a glance. The bar chart ranks total exposure, so you can see the riskiest localities without reading each year.</li>
+      <li>Splitting tornadoes from tropical storms keeps the two very different hazards from being mixed in one count.</li>
+    </ul>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Olamide Afolabi</span>
+    <span><a href="mailto:holartobad@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/olamide-afolabi-/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Fola-b3" target="_blank" rel="noopener">GitHub</a></span>
+  </div>
+</footer>
+</body>
+</html>
