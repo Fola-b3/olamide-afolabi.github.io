@@ -26,36 +26,58 @@
 <main class="wrap">
   <p class="crumb"><a href="../../#projects">← All projects</a></p>
   <div class="project-head">
-    <span class="meta">DASC 690 Capstone · Old Dominion University · Fall 2026</span><span class="status">In progress</span>
+    <span class="meta">DASC 690 Capstone · Old Dominion University · Fall 2026</span>
     <h1>Did three-strikes laws change state crime trends?</h1>
-    <p class="lede">My capstone studies decades of U.S. state crime trends and asks whether crime rates moved after states adopted three-strikes sentencing laws. The results go into interactive Tableau dashboards.</p>
-    <dl class="facts"><div><dt>Role</dt><dd>Solo project</dd></div><div><dt>Tools</dt><dd>Python, pandas, NumPy, Excel, Tableau</dd></div><div><dt>Data</dt><dd>FBI UCR / Crime Data Explorer, U.S. Census</dd></div><div><dt>Status</dt><dd>Final results Dec 2026</dd></div></dl>
+    <p class="lede">My capstone studies 1960 to 2025 U.S. state crime trends and asks whether states that adopted three-strikes sentencing laws in 1993 to 1995 saw different crime trends afterward than states that never adopted one. The results are in four interactive Tableau dashboards.</p>
+    <dl class="facts"><div><dt>Role</dt><dd>Solo project</dd></div><div><dt>Tools</dt><dd>Python (pandas, statsmodels, matplotlib), Tableau Public</dd></div><div><dt>Data</dt><dd>FBI UCR / Crime Data Explorer, Vera Institute, NIJ, BEA, BLS</dd></div><div><dt>Status</dt><dd>Completed Dec 2026</dd></div></dl>
   </div>
   <article class="prose">
 
+    <h2>Interactive dashboards</h2>
+    <ul>
+      <li><a href="https://public.tableau.com/views/Book1_17954972850450/Dashboard1Nationaltrend" target="_blank" rel="noopener"><strong>National trend</strong></a>: the 1960 to 2025 trend with the 1991 peak, the 1993 to 1995 enactment window and the 2013 definition break.</li>
+      <li><a href="https://public.tableau.com/views/Book1_17954972850450/Dashboard2" target="_blank" rel="noopener"><strong>State rankings</strong></a>: the long-run and recent rankings side by side.</li>
+      <li><a href="https://public.tableau.com/views/Book1_17954972850450/Dashboard3-Policy" target="_blank" rel="noopener"><strong>Policy</strong></a>: three-strikes states against comparison states, the event study with outcome and specification filters, and the results table.</li>
+      <li><a href="https://public.tableau.com/views/Book1_17954972850450/Dashboard4DC" target="_blank" rel="noopener"><strong>Washington, DC</strong></a>: DC's violent crime and murder rates against the 50 states.</li>
+    </ul>
+    <p><a class="btn primary" href="https://public.tableau.com/views/Book1_17954972850450/Dashboard1Nationaltrend" target="_blank" rel="noopener">Open the dashboards on Tableau Public</a></p>
+
     <h2>The question</h2>
-    <p>Sentencing policy changed a lot in the 1990s. Did the states that adopted three-strikes laws see different crime trends afterward than the states that didn't?</p>
+    <p>Violent crime rose for three decades, peaked in the early 1990s and then fell sharply. Over the same years many states passed three-strikes laws, which are often given credit for the decline. Did the states that adopted them see different crime trends afterward than the states that didn't?</p>
 
     <h2>Data</h2>
     <ul>
       <li><strong>CORGIS <code>state_crime</code></strong>: FBI Uniform Crime Reporting data by state, 1960–2019.</li>
-      <li><strong>FBI Crime Data Explorer</strong>: extends the state series through 2024, so the analysis covers recent years.</li>
-      <li><strong>U.S. Census population estimates</strong>: used to compute rates per 100,000 residents.</li>
-      <li><strong>Vera Institute policy data</strong>: the year each state enacted its three-strikes law.</li>
+      <li><strong>FBI Crime Data Explorer</strong>: state estimates for 1979–2025, so the analysis reaches the most recent year.</li>
+      <li><strong>Vera Institute Incarceration Trends</strong>: state prison populations and prison rates.</li>
+      <li><strong>NIJ review (NCJ 165369)</strong>: which states passed three-strikes laws, when, and what type of law.</li>
+      <li><strong>BEA and BLS</strong>: per capita income and unemployment as yearly economic controls.</li>
     </ul>
 
     <h2>Approach</h2>
     <ol>
-      <li><strong>Join and clean.</strong> Combine the historical and recent FBI series in Python and standardize state names and years. Then compute per-capita rates.</li>
-      <li><strong>Describe the long-run trend.</strong> Show the early-1990s national peak and rank states over the full period and over recent years.</li>
-      <li><strong>Event-aligned comparison.</strong> Line up adopting states by their enactment year and compare the years before and after adoption. States that never adopted the law serve as a comparison group, and the analysis allows for a lag before any effect shows up.</li>
-      <li><strong>Check robustness.</strong> Compare murder and nonnegligent manslaughter, which have a consistent definition, against total violent crime. Account for the FBI's 2013 rape-definition change and the NIBRS reporting transition.</li>
+      <li><strong>Join and validate.</strong> Built a panel of the 50 states and DC from 1960 to 2025 (3,361 state-years) in Python. Over the 1979–2019 overlap, violent crime rates in the two FBI sources agreed within 5% for 98.9% of state-years.</li>
+      <li><strong>Handle data breaks.</strong> Used violent crime excluding rape as the main measure because of the FBI's 2013 rape-definition change, and flagged the 2021 NIBRS reporting transition.</li>
+      <li><strong>Describe the long-run trend.</strong> Ranked the safest and highest-crime states over 1965–2025 and over 2015–2024. DC is reported separately.</li>
+      <li><strong>Event study.</strong> Lined up the 24 adopting states by years since their own law and compared them with the 26 states that never adopted one, using state and year fixed effects, standard errors clustered by state, pre-trend tests and robustness checks.</li>
     </ol>
 
-    <div class="callout">Three-strikes laws are the main analysis because each state has a clear enactment date. A federal policy like the 1968 Safe Streets Act doesn't have a state-by-state comparison group.</div>
+    <figure>
+      <img src="../../assets/img/crime-national-trend.jpg" alt="Line chart of 50-state violent crime per 100,000 from 1960 to 2025, peaking in 1991, with the 1993 to 1995 three-strikes window and the 2013 definition change marked">
+    </figure>
 
-    <h2>Status</h2>
-    <p>The data pipeline and descriptive dashboards are done and were presented at mid-semester. The policy analysis is underway. This page will be updated with the dashboards, code and findings when the final submission is complete.</p>
+    <h2>Findings</h2>
+    <ul>
+      <li>Violent crime peaked in 1991 and then fell in almost every state, including states that never passed a three-strikes law. The decline started before most of these laws were passed.</li>
+      <li>After accounting for that shared decline, three-strikes states did not see a detectable change in violent crime excluding rape (+3.2%, SE 6.0), aggravated assault or prison rates.</li>
+      <li>The murder estimate is positive but not reliable enough to read as an effect, and the robbery result fails the pre-trend test.</li>
+    </ul>
+
+    <figure>
+      <img src="../../assets/img/crime-event-study.jpg" alt="Event-study chart: estimated difference in violent crime excluding rape between three-strikes and comparison states stays near zero before and after the law, with the confidence band covering zero">
+    </figure>
+
+    <div class="callout">These results do not support the claim that three-strikes laws drove the 1990s crime decline. They also do not prove the laws had no effect: with 24 treated states, the study could miss a modest one.</div>
 
   </article>
 </main>
