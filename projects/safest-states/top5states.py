@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 
 
 
-df = pd.read_csv("cleaned_crime_data.csv")
+df = pd.read_csv("data/cleaned_crime_data.csv")
 
 latest_year = df["Year"].max()
 
@@ -21,7 +21,6 @@ total_violent = df_latest["Data.Totals.Violent.All"].sum()
 total_pop = df_latest["Data.Population"].sum()
 us_avg_violent_rate = (total_violent / total_pop) * 100000
 
-\
 
 states = top5_safest["State"]
 rates = top5_safest["Data.Rates.Violent.All"]
@@ -65,4 +64,5 @@ plt.text(
 )
 
 plt.tight_layout()
+plt.savefig("barchart.png", dpi=150)
 plt.show()

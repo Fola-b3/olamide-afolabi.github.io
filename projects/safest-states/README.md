@@ -9,9 +9,9 @@
 
 For this final project, I was thinking about exploring crime statistics in the United States. I was able to locate a crime dataset that was curated by a collaboration between the U.S. Department of Justice and the Federal Bureau of Investigation. The dataset covers reported incidents from 1960 through 2019 for 2 groups, property crimes—which include burglary, larceny, and motor-vehicle offenses—and violent crimes, such as assault, murder, rape, and robbery. For this analysis, I will only be examining the violent crimes portion.
 
-Here is a copy of the dataset: [Dataset](state_crime(2).csv)
+Here is a copy of the dataset: [Dataset](data/state_crime.csv)
 
-Here is a copy of the link for the data source:https://corgis-edu.github.io/corgis/csv/state_crime/
+Data source: https://corgis-edu.github.io/corgis/csv/state_crime/
 
 ## Question
 
@@ -21,7 +21,7 @@ The first thing I did was clean the data set, i loaded the CSV file and kept onl
 
 Here is a copy of my python code - [Python file](cleaned_dataset.py)
 
-Here is a copy of my cleaned crime dataset: [Dataset](cleaned_crime_data.csv) 
+Here is a copy of my cleaned crime dataset: [Dataset](data/cleaned_crime_data.csv) 
 
 
 
@@ -35,8 +35,8 @@ Here is a copy of my python code - [Python file](top5states.py)
 
 Here is the bar chart visualizing my findings:
 
-<a href="barchart.png">
-    <img src="barchart.png" width="500" height="500">
+<a href="../../assets/img/safest-states-bar.png">
+    <img src="../../assets/img/safest-states-bar.png" width="700">
 </a>
 
 Idiom: Bar Chart / Mark: Line

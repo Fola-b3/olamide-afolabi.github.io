@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The five safest U.S. states for violent crime | Olamide Afolabi</title>
+  <meta name="description" content="CS 625 project: a Python pipeline and chart ranking U.S. states by violent crime rate using FBI data.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../../">Olamide Afolabi</a>
+    <nav class="nav">
+      <a href="../../#projects">Projects</a>
+      <a href="../../#about">About</a>
+      <a href="../../resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="crumb"><a href="../../#projects">← All projects</a></p>
+  <div class="project-head">
+    <span class="meta">CS 625 Data Visualization · Old Dominion University · Fall 2025</span>
+    <h1>The five safest U.S. states for violent crime</h1>
+    <p class="lede">Which U.S. states have the lowest violent crime rates, and how far below the national average are they? I cleaned 60 years of FBI data in Python and answered with one clear chart.</p>
+    <dl class="facts"><div><dt>Tools</dt><dd>Python, pandas, Matplotlib</dd></div><div><dt>Data</dt><dd>CORGIS state_crime (FBI UCR, 1960–2019)</dd></div><div><dt>Scope</dt><dd>Violent crime, 2000–2019</dd></div><div><dt>Code</dt><dd><a href="https://github.com/Fola-b3/olamide-afolabi.github.io/tree/main/projects/safest-states">On GitHub</a></dd></div></dl>
+  </div>
+  <article class="prose">
+
+    <figure>
+      <img src="../../assets/img/safest-states-bar.png" alt="Horizontal bar chart: Maine 115.2, New Hampshire 152.5, Connecticut 183.6, Vermont 202.2, New Jersey 206.9, with a dashed line for the U.S. average of 379.4">
+      <figcaption>Violent crimes per 100,000 residents, 2019. The dashed line is the U.S. rate.</figcaption>
+    </figure>
+
+    <h2>Result</h2>
+    <p>The five safest states are all in the Northeast. All five have violent crime rates at about half the national rate or lower.</p>
+    <table class="rank">
+      <thead><tr><th>#</th><th>State</th><th class="num">Rate per 100k</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Maine</td><td class="num">115.2</td></tr>
+        <tr><td>2</td><td>New Hampshire</td><td class="num">152.5</td></tr>
+        <tr><td>3</td><td>Connecticut</td><td class="num">183.6</td></tr>
+        <tr><td>4</td><td>Vermont</td><td class="num">202.2</td></tr>
+        <tr><td>5</td><td>New Jersey</td><td class="num">206.9</td></tr>
+      </tbody>
+      <tfoot><tr><td></td><td>U.S. rate</td><td class="num">379.4</td></tr></tfoot>
+    </table>
+
+    <h2>How I built it</h2>
+    <ul>
+      <li><strong>Cleaning</strong> (<a href="https://github.com/Fola-b3/olamide-afolabi.github.io/blob/main/projects/safest-states/cleaned_dataset.py"><code>cleaned_dataset.py</code></a>): kept state, year, population and violent crime totals and rates. Limited the data to 2000–2019, removed the national summary rows and coerced types. Then dropped incomplete records.</li>
+      <li><strong>National baseline:</strong> the U.S. rate is total violent crimes divided by total population × 100,000. That's a true population-weighted rate, not an average of state rates. My professor suggested adding this baseline at a progress check.</li>
+      <li><strong>Chart</strong> (<a href="https://github.com/Fola-b3/olamide-afolabi.github.io/blob/main/projects/safest-states/top5states.py"><code>top5states.py</code></a>): a horizontal bar chart so the state names stay readable and the ranking reads from top to bottom. Each bar is labeled with its value, and a reference line marks the national rate.</li>
+    </ul>
+
+    <h2>Files</h2>
+    <ul>
+      <li><a href="https://github.com/Fola-b3/olamide-afolabi.github.io/tree/main/projects/safest-states">Code, data and the full write-up on GitHub</a></li>
+      <li>Data source: <a href="https://corgis-edu.github.io/corgis/csv/state_crime/">CORGIS state_crime dataset</a></li>
+      <li>Course repo with weekly visualization assignments: <a href="https://github.com/Fola-b3/fall25-mcw-Fola-b3">fall25-mcw-Fola-b3</a></li>
+    </ul>
+
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Olamide Afolabi</span>
+    <span><a href="mailto:holartobad@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/olamide-afolabi-/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Fola-b3" target="_blank" rel="noopener">GitHub</a></span>
+  </div>
+</footer>
+</body>
+</html>

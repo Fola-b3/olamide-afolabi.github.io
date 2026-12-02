@@ -1,7 +1,7 @@
 import pandas as pd
 
 
-df = pd.read_csv("state_crime (2).csv")
+df = pd.read_csv("data/state_crime.csv")
 
 cols_needed = [
     "State",
@@ -22,6 +22,6 @@ for col in numeric_cols:
 
 df_states = df_states.dropna(subset=numeric_cols)
 
-df_states.to_csv("cleaned_crime_data.csv", index=False)
+df_states.to_csv("data/cleaned_crime_data.csv", index=False)
 
 
